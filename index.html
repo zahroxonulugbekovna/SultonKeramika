@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sulton Keramika | Logotipli korporativ sovg'alar</title>
+<meta name="theme-color" content="#0b1b45">
+<meta property="og:title" content="Sulton Keramika | Logotipli korporativ sovg'alar">
+<meta property="og:description" content="Qo'l naqshli milliy laganlar va vazalar, markazida kompaniyangiz logotipi. Maket bepul.">
+<meta property="og:image" content="img/hero-real.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1b45'/%3E%3Cpath d='M16 4 28 16 16 28 4 16Z' fill='none' stroke='%23e3c07c' stroke-width='2.4'/%3E%3Cpath d='M16 10 22 16 16 22 10 16Z' fill='none' stroke='%23e3c07c' stroke-width='2.4'/%3E%3C/svg%3E">
+<meta name="description" content="Kompaniyangiz logotipi bilan qo'l naqshli milliy laganlar va vazalar: korporativ sovg'alar sovg'abop qutida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: premium B2B landing, formal and warm
+   IDEA a Rishton/Gijduvon ceramics showroom: cobalt glaze, gold rim, velvet box
+   PICTURE the real logo plate photographed in its box, large in the hero
+   COLOUR cobalt navy ground (asked by owner), gold ink, ivory for text, velvet red as rare accent
+   TYPE Playfair Display + Manrope (same as the ad creatives)
+   LAYOUT laptop: title+offer left, plate photo right; phone: title, photo, buttons */
+:root{color-scheme:dark;--bg:#0a1a44;--bg2:#0e2257;--panel:#122a66;--line:rgba(227,192,122,.28);--gold:#e6c27a;--gold2:#f3d99c;--ink:#f4efe4;--muted:#c4cbe0;--red:#b3122e;--r:14px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+img{height:auto;max-width:100%}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;color:var(--gold);line-height:1.1;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-size:1.25rem}
+p{margin:0}
+a{color:var(--gold)}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.alt{background:var(--bg2)}
+.lead{color:var(--muted);max-width:62ch;margin-top:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:700 16px Manrope,sans-serif}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),#c9973f);color:#0a1a44}
+.btn.ghost{border:1.5px solid var(--gold);color:var(--gold);background:transparent}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,select:focus-visible,input:focus-visible,.chip:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(10,26,68,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+.nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:24px;height:64px}
+.brand{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold);text-decoration:none;font-weight:700;white-space:nowrap}
+.nav nav{display:flex;gap:20px;margin-left:auto}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+.nav nav a:hover{color:var(--gold)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.hero{display:grid;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+.offer{margin-top:20px;font-size:1.15rem;color:var(--ink);max-width:34ch}
+.offer b{color:var(--gold2)}
+.flags{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.flag{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--muted)}
+.flag.hot{border-color:var(--gold);color:var(--gold2)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line)}
+.trust b{display:block;color:var(--gold);font-size:15px}
+.trust span{font-size:13.5px;color:var(--muted)}
+.photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.35);aspect-ratio:4/5;background:#081433}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:32px}
+.price-from{font-family:'Cormorant Garamond',serif;color:var(--gold2);font-size:1.4rem;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.card .in{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card p{font-size:14px;color:var(--muted)}
+.sizes{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:5px 9px;font:600 13px Manrope,sans-serif;cursor:pointer;min-height:32px}
+.chip[aria-pressed=true]{background:var(--gold);color:#0a1a44;border-color:var(--gold)}
+.card .btn{margin-top:auto;min-height:44px;font-size:14px;padding:0 14px}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.works figure{margin:0}
+.marq{overflow:hidden;margin-inline:calc(-1*var(--gut,0px));-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.sizes-line{margin-top:10px;color:var(--ink)}.sizes-line b{color:var(--gold)}
+.marq.mt img{aspect-ratio:4/5!important}
+.marq .works{display:flex!important;gap:22px;width:max-content;animation:marq 40s linear infinite}
+.marq:hover .works{animation-play-state:paused}
+.marq .works figure{flex:0 0 clamp(220px,26vw,340px)}
+@keyframes marq{to{transform:translateX(calc(-50% - 11px))}}
+@media(prefers-reduced-motion:reduce){.marq{overflow-x:auto}.marq .works{animation:none}}
+
+.works img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);display:block}
+.works figcaption{margin-top:10px;text-align:center;font-size:14px;color:var(--muted)}
+.works figcaption b{display:block;color:var(--ink);font-size:15px}
+.vases{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:18px}
+.vase{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.vgal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-bottom:36px}.vgal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);border:1px solid var(--line);display:block}
+.vsub{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.5rem;margin:0 0 16px}
+@media(max-width:700px){.vgal{grid-template-columns:1fr 1fr}.vgal img:first-child{grid-column:1/-1}}
+.vase .in{padding:14px;display:grid;gap:4px;align-content:start;flex:1}
+.vase .h{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.35rem;white-space:nowrap}
+.vase .p{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vase .t{font-size:13px;color:var(--muted)}
+.vase .btn{margin:0 14px 14px;min-height:42px;font-size:14px;padding:0 12px}
+.split{display:grid;gap:40px;align-items:center}
+.split .photo{aspect-ratio:4/5}
+.ticks{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.ticks li{padding-left:30px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:9px;border-left:2px solid var(--gold);border-bottom:2px solid var(--gold);transform:rotate(-45deg)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:0 20px;min-height:44px;font:600 15px Manrope,sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--gold);color:#0a1a44;border-color:var(--gold)}
+.pane{display:grid;gap:32px;align-items:start}
+.mgal{display:grid;grid-template-columns:1fr 1fr;gap:12px}.mgal img{aspect-ratio:4/5!important;height:auto}.mgal img:first-child{grid-column:1/-1}
+.pane img{width:100%;border-radius:var(--r);border:1px solid var(--line);display:block;aspect-ratio:1;object-fit:cover}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line)}
+th{color:var(--gold);font-weight:600;font-size:14px}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+th.n{text-align:right}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tier{border:1px solid var(--line);border-radius:var(--r);padding:20px;background:var(--panel)}
+.tier.best{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold)}
+.tier .q{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:1.6rem;white-space:nowrap}
+.tier p{font-size:14px;color:var(--muted);margin-top:8px}
+.tier .bonus{color:var(--gold2);font-weight:600}
+.pay{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+input[aria-invalid="true"]{border-color:#ff8f8f!important;box-shadow:0 0 0 2px rgba(255,143,143,.35)}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps li{border-top:2px solid var(--gold);padding-top:16px;counter-increment:s}
+.steps li::before{content:counter(s);font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--gold);display:block;line-height:1}
+.steps b{display:block;margin:10px 0 6px;color:var(--ink)}
+.steps span{font-size:14px;color:var(--muted)}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--gold);font-size:1.4rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--muted);margin-top:10px;max-width:70ch}
+.formwrap{display:grid;gap:40px;align-items:start}
+form{background:var(--panel);border:1px solid var(--gold);border-radius:20px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--gold)}
+input,select{font:16px Manrope,sans-serif;color:var(--ink);background:#0a1a44;border:1px solid var(--line);border-radius:10px;min-height:48px;padding:0 14px;width:100%}
+.row2{display:grid;gap:16px}
+.ok{background:var(--panel);border:1px solid var(--gold);border-radius:20px;padding:32px;text-align:left}
+.ok h3{font-size:1.6rem;margin-bottom:10px}
+.contact{display:grid;gap:14px;margin-top:22px}
+.contact div{border-left:2px solid var(--gold);padding-left:14px}
+.contact b{display:block;color:var(--gold)}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.mbar{display:none}
+@media(min-width:900px){.hero{grid-template-columns:1.1fr .9fr}.split{grid-template-columns:.9fr 1.1fr}.pane{grid-template-columns:.9fr 1.1fr}.formwrap{grid-template-columns:.9fr 1.1fr}.row2{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.nav nav{display:none}.nav .btn{margin-left:auto}.works,.tiers,.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.mbar{display:flex;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(10px + env(safe-area-inset-bottom,0px));background:rgba(10,26,68,.97);border-top:1px solid var(--line)}.mbar .btn{flex:1;min-height:46px;padding:0 10px;font-size:14px}body{padding-bottom:72px}.steps{grid-template-columns:1fr}.photo{aspect-ratio:1}}
+@media(prefers-reduced-motion:no-preference){.hero .photo{animation:rise .8s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}}
+
+/* TYPE v2: editorial luxury - Cormorant Garamond display, Manrope text, tracked caps labels */
+body{font:400 16px/1.7 Manrope,system-ui,sans-serif;letter-spacing:.005em}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-.005em;line-height:1.04}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.4rem);color:var(--gold);max-width:17ch}
+h2{font-size:clamp(2.2rem,4.2vw,3.4rem);color:var(--gold)}
+h3{font-size:1.6rem;font-weight:600}
+.eyebrow{display:flex;align-items:center;gap:14px;font:600 12px/1 Manrope,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.eyebrow span{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:20px;letter-spacing:0;font-weight:500;color:var(--gold2)}
+.eyebrow::after{content:"";height:1px;width:56px;background:var(--gold);opacity:.6}
+.lead{font-size:16.5px;color:var(--muted);font-weight:400}
+.offer{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--muted);max-width:42ch;font-weight:400;margin-top:24px}
+.offer b{color:var(--gold2);font-weight:600}
+.flag{border-radius:0;border:0;border-left:1px solid var(--gold);padding:2px 0 2px 12px;font-size:13px;letter-spacing:.04em}
+.flags{gap:18px 28px}
+.btn{border-radius:2px;font:600 13px/1 Manrope,sans-serif;letter-spacing:.16em;text-transform:uppercase;min-height:52px;padding:0 30px}
+.btn.gold{background:var(--gold);color:#0a1a44}
+.btn.gold:hover{background:var(--gold2);filter:none}
+.btn.ghost{border:1px solid rgba(230,194,122,.6)}
+.nav .btn{font-size:11.5px;min-height:40px;padding:0 18px}
+.brand{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.5rem;letter-spacing:.04em}
+.nav nav a{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.sizes-line{font-size:15px;letter-spacing:.01em}
+.sizes-line b{font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12px;margin-right:4px}
+.works figcaption{font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+.works figcaption b{font-family:'Cormorant Garamond',serif;font-size:1.25rem;letter-spacing:0;text-transform:none;font-weight:600;color:var(--gold2)}
+.price-from{font-style:italic;font-size:1.8rem;font-weight:500}
+.vsub{font-size:1.9rem;font-weight:500;color:var(--ink)}
+.vase .h,.tier .q{font-weight:600}
+th{letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+.card,.vase,.tier,form,.ok,.photo,.works img,.vgal img,.pane img{border-radius:4px}
+form{border-color:rgba(230,194,122,.55)}
+.ticks li{font-size:15.5px}
+@media(max-width:600px){.eyebrow{letter-spacing:.2em;font-size:11px}.eyebrow::after{display:none}.hero h1{font-size:2.5rem}h2{font-size:2.1rem}.mbar .btn{font-size:11.5px;letter-spacing:.12em}.btn{padding:0 22px}}
+
+.facts{padding:clamp(56px,8vw,112px) max(5vw,16px);background:linear-gradient(180deg,#07142f,#0a1a44);border-block:1px solid var(--line);text-align:center}
+.facts .eyebrow{justify-content:center}.facts .eyebrow::before{content:"";height:1px;width:56px;background:var(--gold);opacity:.6}
+.manifest{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.8rem,3.6vw,3rem);line-height:1.2;color:var(--ink);max-width:24ch;margin:0 auto}
+.manifest em{color:var(--gold);font-style:italic}
+.fgrid{list-style:none;padding:0;margin:clamp(40px,5vw,64px) auto 0;max-width:1100px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.fgrid li{padding:8px 22px;border-left:1px solid var(--line)}.fgrid li:first-child{border-left:0}
+.fgrid b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.8rem,2.6vw,2.4rem);color:var(--gold);line-height:1.1}
+.fgrid span{display:block;margin-top:8px;font-size:14px;color:var(--muted)}
+@media(max-width:600px){.facts .eyebrow::before{display:none}}
+@media(max-width:800px){.fgrid{grid-template-columns:1fr 1fr;row-gap:28px}.fgrid li:nth-child(3){border-left:0}}
+
+/* MOBILE READABILITY: nothing under 14px on phones, body 17px */
+@media(max-width:600px){
+body{font-size:17px}
+.lead,.offer,.ticks li{font-size:17px}
+.eyebrow{font-size:13px;letter-spacing:.18em}
+.flag{font-size:15px}
+.btn,.mbar .btn{font-size:14.5px;letter-spacing:.1em}
+.nav .btn{font-size:13px}
+.sizes-line{font-size:16.5px}.sizes-line b{font-size:14px}
+.fgrid span,.tier p,.vase .t,.note,footer,td{font-size:15.5px}
+.fgrid b{font-size:2rem}
+th{font-size:13.5px}
+label{font-size:14px;letter-spacing:.1em}
+.works figcaption b{font-size:1.4rem}
+.works figcaption{font-size:14px}
+.manifest{font-size:2rem}
+.vase .h{font-size:1.5rem}.vase .p{font-size:17px}
+}
+
+/* REF v3: corporate navy + white, full-bleed hero, overlapping cards, light section (user reference) */
+:root{--bg:#0b1b45;--bg2:#0f2457;--panel:#132c68;--line:rgba(160,185,240,.22);--blue:#2f6fe4;--blue2:#4a86f5;--ink:#ffffff;--muted:#c3cde6;--gold:#e3c07c;--gold2:#f0d49a}
+body{font:400 16px/1.7 Montserrat,system-ui,sans-serif;letter-spacing:0}
+h1{font-family:Marcellus,Georgia,serif!important;font-weight:400;color:#fff;letter-spacing:0;line-height:1.15}
+h2{font-family:Montserrat,sans-serif!important;font-weight:500;color:#fff;font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.01em;line-height:1.2}
+h3{font-family:Montserrat,sans-serif!important;font-weight:600;color:#fff;font-size:1.2rem;line-height:1.25}
+.eyebrow{display:none!important}
+.lead{color:var(--muted)}
+.btn{font:600 15px/1 Montserrat,sans-serif;letter-spacing:.01em;text-transform:none;border-radius:6px;min-height:48px;padding:0 26px}
+.btn.gold{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(47,111,228,.35)}
+.btn.gold:hover{background:var(--blue2)}
+.btn.ghost{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn.sm{min-height:38px;padding:0 18px;font-size:13.5px;background:#f4f6fb;color:#0b1b45;border-radius:5px;font-weight:600}
+.btn.sm:hover{background:#fff}
+header{background:rgba(11,27,69,.92);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:76px}
+.brand{font:700 1.15rem Montserrat,sans-serif!important;letter-spacing:.06em;color:#fff!important;display:flex;align-items:center;gap:10px}
+.brand .mark{width:30px;height:30px;color:#fff}
+.nav nav a{font:500 14.5px Montserrat,sans-serif;letter-spacing:0;text-transform:none;color:#dfe6f5;padding:6px 0;border-bottom:2px solid transparent}
+.nav nav a.on,.nav nav a:hover{color:#fff;border-bottom-color:#fff}
+.nav .btn{min-height:42px;padding:0 24px;font-size:14px;letter-spacing:0;white-space:nowrap}
+.hero2{position:relative;overflow:hidden;min-height:min(86vh,760px);display:flex;align-items:center;padding:96px max(5vw,16px) 170px;background:#0b1b45}
+.hbg{position:absolute;inset:0 0 0 38%;background:url(img/hero-real.jpg) center 40%/cover no-repeat}
+.hero2::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#0b1b45 36%,rgba(11,27,69,.75) 52%,rgba(11,27,69,.15) 78%,rgba(11,27,69,.05)),linear-gradient(0deg,#0b1b45 0,rgba(11,27,69,0) 30%)}
+.hin{position:relative;z-index:2;width:100%}
+.hero2 h1{font-size:clamp(2.4rem,4.6vw,3.9rem);max-width:15ch}
+.hero2 .offer{color:#e8edf8;font-size:clamp(1.05rem,1.3vw,1.2rem);max-width:40ch;margin-top:22px}
+.catsband{padding:0 max(5vw,16px) clamp(56px,7vw,96px);background:linear-gradient(180deg,#0b1b45,#0f2457)}
+.cats{position:relative;z-index:3;margin-top:-120px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.cat{background:var(--panel);border:1px solid rgba(255,255,255,.12);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.cat img{width:100%;aspect-ratio:16/11;object-fit:cover;display:block}
+.cin{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1;background:linear-gradient(180deg,#16306f,#112862)}
+.ct{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.ct svg,.adv svg{width:30px;height:30px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ct svg{color:#fff;opacity:.9}
+.cin p{font-size:14px;color:var(--muted);line-height:1.55}
+.cin .btn{margin-top:auto;align-self:flex-start}
+.light{background:#f2f5fb;color:#14213d;padding:clamp(56px,7vw,96px) max(5vw,16px)}
+.light h2{color:#0b1b45}
+.lgrid{display:grid;gap:48px}
+.ltxt{color:#3c4a66;margin:14px 0 24px;max-width:52ch}
+.light img{width:100%;border-radius:6px;display:block;box-shadow:0 18px 40px rgba(11,27,69,.18)}
+.adv{list-style:none;padding:0;margin:26px 0 30px;display:grid;grid-template-columns:1fr 1fr;gap:26px 28px}
+.adv li{display:flex;gap:14px;align-items:flex-start}
+.adv svg{color:var(--blue);width:34px;height:34px;padding:4px;border:1.5px solid var(--blue);border-radius:6px}
+.adv b{display:block;color:#0b1b45;font-size:15px;font-weight:600}
+.adv span{display:block;font-size:14px;color:#55617a;line-height:1.5;margin-top:4px}
+.band{background:var(--bg)}.alt{background:var(--bg2)}
+.head{margin-bottom:28px}
+.sizes-line b,.price-from{color:var(--gold2)}
+.price-from{font-family:Montserrat,sans-serif;font-style:normal;font-weight:600;font-size:1.5rem}
+.marq .works figure{background:var(--panel);border:1px solid rgba(255,255,255,.12);border-radius:8px;overflow:hidden;box-shadow:0 14px 36px rgba(0,0,0,.28)}
+.marq .works img{border:0;border-radius:0}
+.works figcaption{margin:0;padding:14px 16px;text-align:left;font-size:13px;letter-spacing:0;text-transform:none}
+.works figcaption b{font:600 15px Montserrat,sans-serif!important;color:#fff!important}
+.vgal img,.pane img,.photo,form,.ok{border-radius:8px;border-color:rgba(255,255,255,.14)}
+.ticks li::before{border-color:var(--blue2)}
+label{font:600 13px Montserrat,sans-serif;letter-spacing:.02em;text-transform:none;color:#dfe6f5}
+input,select{font-family:Montserrat,sans-serif;background:#0b1b45;border-radius:6px}
+form{border:1px solid rgba(255,255,255,.18);background:var(--panel)}
+.contact div{border-left-color:var(--blue2)}.contact b{color:#fff}
+.contact a{color:var(--gold2)}
+footer{background:#081536}
+@media(min-width:900px){.lgrid{grid-template-columns:1fr 1fr;gap:64px}}
+@media(max-width:1000px){.cats{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.nav{height:64px}}
+@media(max-width:600px){
+.hero2{min-height:0;padding:64px 16px 150px;align-items:flex-end}
+.hbg{inset:0}
+.hero2::before{background:linear-gradient(180deg,rgba(11,27,69,.55) 0,rgba(11,27,69,.82) 45%,#0b1b45 100%)}
+.hero2 h1{font-size:2.3rem}
+.hero2 .offer{font-size:17px}
+.cats{grid-template-columns:1fr;margin-top:-90px;gap:14px}
+.cat{flex-direction:row}.cat img{width:38%;aspect-ratio:auto;min-height:100%;object-fit:cover}.cin{padding:14px 14px 16px;gap:8px}.ct svg{display:none}.cat h3{font-size:1.05rem}
+.cin p{font-size:14.5px;line-height:1.45}
+.adv{grid-template-columns:1fr;gap:20px}
+.adv span{font-size:15px}
+.btn,.mbar .btn{font-size:15px;letter-spacing:0}
+.brand{font-size:1rem!important}.brand .mark{width:24px;height:24px}
+.nav .btn{font-size:13.5px;padding:0 16px}
+label{font-size:14px}
+}
+
+/* HERO v4: visual, plate composition + trust */
+.hero3{position:relative;overflow:hidden;padding:clamp(48px,6vw,88px) max(5vw,16px) 170px;background:radial-gradient(70% 80% at 78% 40%,#1d3f94 0,#0f2457 45%,#0b1b45 75%)}
+.hero3::before{content:"";position:absolute;inset:0;opacity:.07;background-image:radial-gradient(circle at 50% 50%,transparent 0 9px,#e3c07c 9px 10px,transparent 10px 22px,#e3c07c 22px 23px,transparent 23px);background-size:64px 64px;pointer-events:none}
+.h3grid{position:relative;display:grid;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(227,192,124,.5);background:rgba(227,192,124,.08);color:var(--gold2);border-radius:999px;padding:7px 16px;font:600 13px Montserrat,sans-serif;letter-spacing:.04em}
+.pill span{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(227,192,124,.2)}
+.hero3 h1{font-size:clamp(2.4rem,4.4vw,3.8rem);margin-top:22px;max-width:15ch}
+.hero3 h1 em{font-style:normal;color:var(--gold);background:linear-gradient(180deg,#f6dea6,#d4a752);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero3 .offer{color:#dfe6f5;max-width:42ch;margin-top:20px;font-size:clamp(1.05rem,1.3vw,1.18rem)}
+.hero3 .offer b{color:var(--gold2);font-weight:600}
+.trust3{display:flex;align-items:center;gap:16px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12)}
+.avs{display:flex;flex:none}
+.avs img{width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #0f2457;margin-left:-12px;box-shadow:0 4px 10px rgba(0,0,0,.35)}
+.avs img:first-child{margin-left:0}
+.trust3 p{font-size:14px;color:var(--muted);line-height:1.45}
+.trust3 b{display:block;color:#fff;font-size:14.5px}
+.h3vis{position:relative;min-height:420px}
+.glow{position:absolute;inset:8% 4% 4% 10%;border-radius:50%;background:radial-gradient(circle,rgba(227,192,124,.35),transparent 65%);filter:blur(20px)}
+.h3vis .main{position:relative;display:block;width:78%;margin-left:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:1px solid rgba(227,192,124,.55);box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.h3vis .side{position:absolute;left:0;bottom:-6%;width:40%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;border:4px solid #0f2457;box-shadow:0 20px 50px rgba(0,0,0,.55);transform:rotate(-4deg)}
+.chip3{position:absolute;background:rgba(255,255,255,.96);color:#0b1b45;border-radius:10px;padding:10px 16px;font-size:12.5px;line-height:1.3;box-shadow:0 14px 30px rgba(0,0,0,.35)}
+.chip3 b{display:block;font:700 1.25rem Montserrat,sans-serif;color:#0b1b45}
+.chip3.c1{top:8%;left:6%}
+.chip3.c2{right:-2%;bottom:16%;background:linear-gradient(180deg,#f3d99c,#d9b064)}
+.hero3 + .catsband .cats{margin-top:-110px}
+@media(min-width:900px){.h3grid{grid-template-columns:1.05fr .95fr}}
+@media(max-width:899px){.h3vis{max-width:460px;margin:0 auto;width:100%}}
+@media(max-width:600px){
+.hero3{padding:34px 16px 140px}
+.hero3 h1{font-size:2.25rem;margin-top:16px}
+.hero3 .offer{font-size:16.5px}
+.h3grid{gap:30px}
+.h3vis{min-height:0;order:-1;margin-top:0}
+.h3vis .main{width:74%}
+.h3vis .side{width:42%;bottom:-8%}
+.chip3{padding:8px 12px;font-size:11.5px}.chip3 b{font-size:1.05rem}
+.chip3.c2{right:0}
+.h3txt{order:0}
+.trust3{gap:12px}.avs img{width:40px;height:40px;margin-left:-10px}.trust3 p{font-size:13.5px}
+}
+.hero3{padding-bottom:clamp(64px,7vw,104px)!important}@media(max-width:600px){.hero3{padding-bottom:56px!important}}
+</style>
+
+</head>
+<body>
+<header><div class="nav">
+<a class="brand" href="#top"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 30 16 16 30 2 16Z" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M16 9 23 16 16 23 9 16Z" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>SULTON KERAMIKA</a>
+<nav aria-label="Asosiy"><a href="#top" class="on">Bosh sahifa</a><a href="#laganlar">Laganlar</a><a href="#premium">Yog'och</a><a href="#metall">Metall</a><a href="#vazalar">Vazalar</a></nav>
+<a class="btn gold" href="#ariza">Bog'lanish</a>
+</div></header>
+
+<main id="top">
+<section class="hero3">
+<div class="wrap h3grid">
+<div class="h3txt">
+<p class="pill"><span></span>Qo'l ishi · Korporativ sovg'alar</p>
+<h1>Hamkorlaringizga <em>brendingiz</em> bilan hurmat ko'rsating</h1>
+<p class="offer">O'zbek hunarmandchiligi va sizning logotipingiz bitta sovg'ada. Logotipni yuboring, <b>maketni bepul chizib beramiz</b>.</p>
+<div class="ctas"><a class="btn gold" href="#ariza">Bepul maket olish</a><a class="btn ghost" href="https://t.me/Sulton_Keramik" target="_blank" rel="noopener">Telegramga yozish</a></div>
+<div class="trust3">
+<div class="avs"><img src="img/nm-mudofaa.jpg" width="900" height="900" alt=""><img src="img/nm-navoiyazot.jpg" width="900" height="900" alt=""><img src="img/nm-silkroad.jpg" width="900" height="900" alt=""><img src="img/nm-tamerlane.jpg" width="900" height="900" alt=""></div>
+<p><b>Bizga ishonganlar</b>Mudofaa vazirligi, Navoiyazot, Silk Road Energy va boshqalar</p>
+</div>
+</div>
+<div class="h3vis">
+<div class="glow" aria-hidden="true"></div>
+<img class="main" src="img/hero-real.jpg" width="960" height="1200" alt="Silk Road Energy logotipi tushirilgan qo'l naqshli ko'k lagan baxmal qutida">
+<img class="side" src="img/rl-yashil.jpg" width="800" height="1000" alt="Advokatlik byurosi emblemasi tushirilgan yashil lagan qutida">
+<div class="chip3 c1"><b>300 000</b>so'mdan boshlab</div>
+<div class="chip3 c2"><b>3–5 kun</b>tayyorlash muddati</div>
+</div>
+</div>
+</section>
+
+<section class="band alt" id="laganlar"><div class="wrap">
+<div class="head"><div><p class="eyebrow"><span>01</span>Kolleksiya</p><h2>Sopol lagan dizaynlari</h2><p class="lead">Har bir dizayn 6 xil o'lchamda tayyorlanadi. Markazga kompaniya logotipi, tabrik matni yoki hamkoringiz portreti tushiriladi.</p><p class="lead sizes-line"><b>O'lchamlar:</b> 28, 32, 38, 42, 46 va 50 sm. <b>Narxi:</b> 300 000 so'mdan boshlab. Buyurtma soniga qarab narxlar o'zgaradi.</p></div></div>
+<div class="marq mt"><div class="works" id="cards"></div></div>
+<div class="ctas" style="margin-top:28px"><a class="btn gold" href="#ariza" data-prod="Sopol lagan">Bepul maket olish</a></div>
+</div></section>
+
+<section class="band" id="ishlar"><div class="wrap">
+<div class="head"><div><p class="eyebrow"><span>02</span>Ishonch</p><h2>Bizning hamkorlar</h2></div></div>
+<div class="marq"><div class="works">
+<figure><img src="img/nm-silkroad.jpg" width="900" height="900" loading="lazy" alt="Silk Road Energy logotipli ko'k naqshli lagan"><figcaption><b>Energetika kompaniyasi</b></figcaption></figure>
+<figure><img src="img/nm-tamerlane.jpg" width="900" height="900" loading="lazy" alt="Tamerlane Express logotipli qizil naqshli lagan"><figcaption><b>Logistika kompaniyasi</b></figcaption></figure>
+<figure><img src="img/nm-mudofaa.jpg" width="900" height="900" loading="lazy" alt="Mudofaa vazirligi emblemasi tushirilgan naqshli lagan"><figcaption><b>Mudofaa vazirligi</b></figcaption></figure>
+<figure><img src="img/nm-yurist.jpg" width="900" height="900" loading="lazy" alt="Advokatlik byurosi emblemasi tushirilgan yashil lagan"><figcaption><b>Advokatlik byurosi</b></figcaption></figure>
+<figure><img src="img/nm-navoiyazot.jpg" width="900" height="900" loading="lazy" alt="Navoiyazot AJ uchun esdalik lagani"><figcaption><b>Navoiyazot AJ</b></figcaption></figure>
+<figure aria-hidden="true"><img src="img/nm-silkroad.jpg" width="900" height="900" loading="lazy" alt="Silk Road Energy logotipli ko'k naqshli lagan"><figcaption><b>Energetika kompaniyasi</b></figcaption></figure>
+<figure aria-hidden="true"><img src="img/nm-tamerlane.jpg" width="900" height="900" loading="lazy" alt="Tamerlane Express logotipli qizil naqshli lagan"><figcaption><b>Logistika kompaniyasi</b></figcaption></figure>
+<figure aria-hidden="true"><img src="img/nm-mudofaa.jpg" width="900" height="900" loading="lazy" alt="Mudofaa vazirligi emblemasi tushirilgan naqshli lagan"><figcaption><b>Mudofaa vazirligi</b></figcaption></figure>
+<figure aria-hidden="true"><img src="img/nm-yurist.jpg" width="900" height="900" loading="lazy" alt="Advokatlik byurosi emblemasi tushirilgan yashil lagan"><figcaption><b>Advokatlik byurosi</b></figcaption></figure>
+<figure aria-hidden="true"><img src="img/nm-navoiyazot.jpg" width="900" height="900" loading="lazy" alt="Navoiyazot AJ uchun esdalik lagani"><figcaption><b>Navoiyazot AJ</b></figcaption></figure>
+</div></div>
+</div></section>
+
+<section class="band alt" id="quti"><div class="wrap split">
+<div class="photo"><img src="img/quti-1.jpg" width="800" height="1000" loading="lazy" alt="Markazida portret tushirilgan qo'l naqshli lagan baxmal qutida"></div>
+<div>
+<p class="eyebrow"><span>03</span>Portretli lagan</p><h2>Xorijiy hamkoringiz uchun shaxsiy sovg'a</h2>
+<p class="lead">Hamkoringiz portreti qo'l naqshli milliy lagan markaziga tushiriladi. Bunday sovg'a unutilmaydi: u O'zbekiston va sizning kompaniyangizni har kuni eslatib turadi.</p>
+<ul class="ticks"><li>Markazda hamkoringiz portreti, ismi va tabrik matni</li><li>Fotosuratni yuborasiz, maketni bepul tayyorlaymiz</li><li>Baxmal sovg'a qutisi va shaffof taglik narxga kiradi</li><li>Buyurtma soniga qarab 3–5 kunda tayyor</li></ul>
+<div class="ctas"><a class="btn gold" href="#ariza" data-prod="Portretli lagan">Portretli lagan buyurtma qilish</a></div>
+</div>
+</div></section>
+
+<section class="band" id="premium"><div class="wrap">
+<div class="head"><div><p class="eyebrow"><span>04</span>Yog'och</p><h2>Yog'och laganlar</h2><p class="lead">Eng muhim hamkor yoki rasmiy mehmonga alohida sovg'a kerak bo'lsa.</p></div></div>
+<div class="pane" id="p-yogoch">
+<img src="img/yogoch-real.jpg" width="900" height="1000" loading="lazy" style="aspect-ratio:9/10" alt="O'yma naqshli yog'och lagan, markazida masjid gravyurasi, ko'k baxmal qutida">
+<div><h3>O'yma naqshli yog'och lagan</h3><p class="lead">Chetidagi islimiy naqsh qo'lda o'yiladi, markazga logotip va tadbir nomi gravyura qilinadi. Konferensiya, yubiley va xalqaro tadbirlar uchun.</p><ul class="ticks"><li>Logotip, tadbir nomi va yil gravyurasi</li><li>Baxmal quti va taglik bilan</li></ul><div class="ctas"><a class="btn gold" href="#ariza" data-prod="Yog'och lagan">Narxini bilish</a></div></div>
+</div>
+</div></section>
+
+
+<section class="band alt" id="metall"><div class="wrap">
+<div class="head"><div><p class="eyebrow"><span>05</span>Metall</p><h2>Metall laganlar</h2><p class="lead" style="color:var(--gold);margin-bottom:6px">VIP mehmonlar va biznes uchun premium sovg'alar</p><p class="lead">Toshkent, Samarqand va boshqa shaharlar me'morchiligi gravyurasi, markazda sizning logotipingiz yoki gerbingiz. Rasmiy delegatsiyalar va maxsus mehmonlar uchun. Charm yoki yog'och sovg'a qutisi va taglik bilan.</p></div></div>
+<div class="marq mt"><div class="works"><figure><img src="img/mt-1.jpg" width="800" height="1000" loading="lazy" alt="Oltin metall lagan qizil yog'och qutida"></figure><figure><img src="img/mt-2.jpg" width="800" height="1000" loading="lazy" alt="Oltin metall lagan charm qutida"></figure><figure><img src="img/mt-3.jpg" width="800" height="1000" loading="lazy" alt="Kumush rangli shaharlar gravyurali lagan charm qutida"></figure><figure><img src="img/mt-4.jpg" width="800" height="1000" loading="lazy" alt="Amir Temur va shaharlar gravyurali oltin lagan charm qutida"></figure><figure aria-hidden="true"><img src="img/mt-1.jpg" width="800" height="1000" loading="lazy" alt="Oltin metall lagan qizil yog'och qutida"></figure><figure aria-hidden="true"><img src="img/mt-2.jpg" width="800" height="1000" loading="lazy" alt="Oltin metall lagan charm qutida"></figure><figure aria-hidden="true"><img src="img/mt-3.jpg" width="800" height="1000" loading="lazy" alt="Kumush rangli shaharlar gravyurali lagan charm qutida"></figure><figure aria-hidden="true"><img src="img/mt-4.jpg" width="800" height="1000" loading="lazy" alt="Amir Temur va shaharlar gravyurali oltin lagan charm qutida"></figure></div></div>
+<div class="ctas" style="margin-top:28px"><a class="btn gold" href="#ariza" data-prod="Metall lagan">Narxini bilish</a></div>
+</div></section>
+
+<section class="band" id="vazalar"><div class="wrap">
+<div class="head"><div><p class="eyebrow"><span>06</span>Vazalar</p><h2>Rasmli premium vazalar</h2><p class="lead">Rahbarlar va hurmatli mehmonlar uchun. Narxga rasm tushirish, dizayner xizmati, vazaga mos quti va tuman markazigacha yetkazib berish kiradi.</p></div><div class="price-from">1 300 000 so'mdan</div></div>
+<div class="vgal">
+<img src="img/vf-1.jpg" width="800" height="1000" loading="lazy" alt="Portret tushirilgan qo'l naqshli baland vaza">
+<img src="img/vf-2.jpg" width="800" height="1000" loading="lazy" alt="Esdalik surati va tabrik yozuvi tushirilgan naqshli vaza">
+<img src="img/vf-3.jpg" width="800" height="1000" loading="lazy" alt="Rasmiy uchrashuv surati tushirilgan naqshli vaza">
+</div>
+<p class="lead sizes-line"><b>O'lchamlar:</b> 45 sm dan 120 sm gacha. <b>Narxi:</b> 1 300 000 dan 6 700 000 so'mgacha, o'lcham va naqshga qarab.</p>
+<div class="ctas" style="margin-top:24px"><a class="btn gold" href="#ariza" data-prod="Vaza">Vaza narxini bilish</a></div>
+</div></section>
+
+<section class="band alt" id="ariza"><div class="wrap formwrap">
+<div>
+<p class="eyebrow"><span>07</span>Ariza</p><h2>Bepul maket oling</h2>
+<p class="lead">Ism va telefoningizni qoldiring. Menejer 30 daqiqa ichida bog'lanib, logotipingizni so'raydi va maketni tayyorlab beradi.</p>
+<div class="contact">
+<div><b>Telefon (Sharifjon)</b><a href="tel:+998905844443">+998 90 584 44 43</a></div>
+<div><b>Telegram</b><a href="https://t.me/Sulton_Keramik" target="_blank" rel="noopener">@Sulton_Keramik</a></div>
+<div><b>Ish vaqti</b>Har kuni 9:00–21:00</div>
+<div><b>Manzil</b><a href="https://yandex.uz/maps/?text=Norbekov%20Business%20Center%2C%20Sebzor%2052A%2C%20Toshkent" target="_blank" rel="noopener">Norbekov Business Center, Sebzor 52A</a></div>
+</div>
+</div>
+<div>
+<form id="f" novalidate>
+<div class="row2">
+<label>Ismingiz<input id="name" name="name" autocomplete="name" required></label>
+<label>Telefon raqamingiz<input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+998 90 123 45 67" maxlength="17" required></label>
+</div>
+<input type="hidden" id="prod" name="prod" value="Sopol lagan">
+<label>Nechta dona<select id="qty" name="qty"><option>1 dona</option><option>2–10 dona</option><option>11–20 dona</option><option>21–49 dona</option><option>50–99 dona</option><option>100+ dona</option></select></label>
+<input type="hidden" id="design" name="design">
+<p id="err" class="note" style="color:#ffb4b4;margin:0" role="alert" hidden></p>
+<button class="btn gold" type="submit">Bepul maket olish</button>
+</form>
+<div class="ok" id="ok" hidden><h3>Rahmat!</h3><p>Arizangiz qabul qilindi. Menejer 30 daqiqa ichida siz bilan bog'lanadi.</p></div>
+</div>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="wrap"><span>© Sulton Keramika. Qo'l naqshli milliy laganlar va vazalar.</span><span>Norbekov Business Center, Sebzor 52A · <a href="tel:+998905844443">+998 90 584 44 43</a> · 9:00–21:00</span></div></footer>
+
+<div class="mbar"><a class="btn gold" href="#ariza">Bepul maket</a><a class="btn ghost" href="https://t.me/Sulton_Keramik" target="_blank" rel="noopener">Telegram</a></div>
+
+<script>
+{
+const designs=[
+ {id:'moviy',name:"Moviy geometriya",img:'rl-silk.jpg',d:"Silk Road Energy logotipi bilan"},
+ {id:'navoiy',name:"Ko'k saroy",img:'rl-navoiy.jpg',d:"Navoiyazot AJ uchun esdalik"},
+ {id:'yashil',name:"Yashil bog'",img:'rl-yashil.jpg',d:"Advokatlik byurosi emblemasi"}
+];
+const sizes=[28,32,38,42,46,50];
+const vazalar=[['45–50 sm',1300000,'v45','Ish stoli va javon uchun'],['60–65 sm',2600000,'v60','Kabinet uchun'],['70 sm',3200000,'v70','Kabinet va mehmonxona'],['80–85 sm',3800000,'v80','Katta xona uchun'],['100–120 sm',5800000,'v100','Zal va qabulxona'],['95–100 sm',6700000,'v95','Premium naqsh, eng nafis']];
+const fmt=n=>n.toLocaleString('ru-RU').replace(/ /g,' ');
+const pick={};
+{const f=(x,h)=>`<figure${h?' aria-hidden="true"':''}><img src="img/${x.img}" width="800" height="1000" loading="lazy" alt="${x.name} sopol lagan, ${x.d}"><figcaption><b>${x.name}</b></figcaption></figure>`;{const set=designs.map(x=>f(x,0)).join('')+designs.map(x=>f(x,1)).join('');document.getElementById('cards').innerHTML=set+set.replace(/<figure>/g,'<figure aria-hidden="true">');}}
+designs.forEach(x=>pick[x.id]=42);
+document.addEventListener('click',e=>{
+ const c=e.target.closest('.chip');
+ if(c){document.querySelectorAll(`.chip[data-d="${c.dataset.d}"]`).forEach(b=>b.setAttribute('aria-pressed',b===c));pick[c.dataset.d]=+c.dataset.s;return;}
+ const d=e.target.closest('[data-design]');
+ if(d){const x=designs.find(y=>y.id===d.dataset.design);document.getElementById('prod').value='Sopol lagan';document.getElementById('design').value=`${x.name}, ${pick[x.id]} sm`;}
+ const p=e.target.closest('[data-prod]');
+ if(p){document.getElementById('prod').value=p.dataset.prod;document.getElementById('design').value=p.dataset.vsize?`Vaza ${p.dataset.vsize}`:'';}
+});
+const tabs=[...document.querySelectorAll('.tab')];
+const show=t=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});};
+if(tabs.length)tabs.forEach((b,i)=>{b.addEventListener('click',()=>show(b));b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs.at((i+(e.key==='ArrowRight'?1:-1))%tabs.length);n.focus();show(n);}});});
+const f=document.getElementById('f');
+const pin=document.getElementById('phone');
+const fmtPh=v=>{let d=v.replace(/\D/g,'');if(!d.startsWith('998'))d='998'+d.replace(/^998?/,'');d=d.slice(0,12);const p=[d.slice(0,3),d.slice(3,5),d.slice(5,8),d.slice(8,10),d.slice(10,12)].filter(Boolean);return '+'+p.join(' ');};
+pin.addEventListener('focus',()=>{if(!pin.value)pin.value='+998 ';});
+pin.addEventListener('input',()=>{pin.value=fmtPh(pin.value);document.getElementById('err').hidden=true;pin.removeAttribute('aria-invalid');});
+f.addEventListener('submit',e=>{
+ e.preventDefault();
+ const nm=document.getElementById('name').value.trim(),pi=document.getElementById('phone'),er=document.getElementById('err');
+ let d=pi.value.replace(/\D/g,'');if(d.length===9)d='998'+d;
+ const msg=!nm?"Ismingizni kiriting.":!/^998\d{9}$/.test(d)?"Telefon raqami to'liq emas. Masalan: +998 90 123 45 67":"";
+ er.textContent=msg;er.hidden=!msg;pi.setAttribute('aria-invalid',msg.startsWith('Telefon'));
+ if(msg){(msg.startsWith('Telefon')?pi:document.getElementById('name')).focus();return;}
+ // TODO: arizani Telegram bot / CRM ga yuborish shu yerga ulanadi
+ f.hidden=true;document.getElementById('ok').hidden=false;
+});
+}
+</script>
+
+</body>
+</html>
