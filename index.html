@@ -1169,7 +1169,7 @@ f.addEventListener('submit',e=>{
  const txt=['🆕 Saytdan yangi ariza','👤 '+lead.name,'📞 '+lead.phone,'📦 '+lead.product+(lead.details?' ('+lead.details+')':''),'🔢 '+lead.quantity,lead.utm_source?('📣 '+lead.utm_source+' / '+lead.utm_campaign):'📣 to\'g\'ridan-to\'g\'ri'].join('\n');
  const toTg=TG_CHAT.startsWith('__')?Promise.resolve():fetch('https://api.telegram.org/bot'+TG+'/sendMessage',{method:'POST',mode:'no-cors',body:new URLSearchParams({chat_id:TG_CHAT,text:txt})}).catch(()=>{});
  const toCrm=fetch(HOOK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(lead)})
-  .catch(()=>fetch(HOOK,{method:'POST',mode:'no-cors',body:new URLSearchParams(lead)}))
+  .catch(()=>fetch(HOOK,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify(lead)}))
   .catch(()=>{});
  Promise.all([toTg,toCrm]).finally(done);
 });
