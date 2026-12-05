@@ -1161,7 +1161,7 @@ f.addEventListener('submit',e=>{
  er.textContent=msg;er.hidden=!msg;pi.setAttribute('aria-invalid',msg.startsWith('Telefon'));
  if(msg){(msg.startsWith('Telefon')?pi:document.getElementById('name')).focus();return;}
  const q=new URLSearchParams(location.search);
- const lead={name:nm,phone:'+'+d,quantity:document.getElementById('qty').value,product:document.getElementById('prod').value,details:document.getElementById('design').value,source:'Sayt: Sulton Keramika B2B',page_url:location.href,utm_source:q.get('utm_source')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',created_at:new Date().toISOString()};
+ const lead={name:nm,full_name:nm,phone:'+'+d,phone_number:'+'+d,quantity:document.getElementById('qty').value,product:document.getElementById('prod').value,details:document.getElementById('design').value,source:'Sayt: Sulton Keramika B2B',page_url:location.href,utm_source:q.get('utm_source')||'',utm_campaign:q.get('utm_campaign')||'',utm_content:q.get('utm_content')||'',created_at:new Date().toISOString()};
  const HOOK='https://app.targenix.uz/api/webhooks/ingest/5cfbdd92-1fc2-4cd9-840d-ddc57f77c628';
  const btn=f.querySelector('button');btn.disabled=true;btn.textContent='Yuborilmoqda...';
  const done=()=>{f.hidden=true;document.getElementById('ok').hidden=false;try{window.fbq&&fbq('track','Lead');}catch(e){}};
